@@ -1,0 +1,20 @@
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+*.local
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+# Zálohy a exporty s osobnými údajmi nikdy nepatria do repozitára
+clear-zaloha-*
+*.clear.json
+backups/
+zalohy/
+*.pem
+*.key
