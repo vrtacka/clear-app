@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="sk" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>CLEAR.</title>
+    <meta name="description" content="Súkromný denník abstinencie a znižovania spotreby. Bez účtu, bez cloudu, funguje offline." />
+    <meta name="theme-color" content="#0f1216" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="CLEAR." />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <style>
+      html { background: #0f1216; }
+      #boot { position: fixed; inset: 0; display: grid; place-content: center; color: #fff; font: 700 34px system-ui, sans-serif; letter-spacing: -0.02em; }
+      #boot i { color: #3b7bff; font-style: normal; }
+    </style>
+  </head>
+  <body>
+    <div id="root"><div id="boot"><span>CLEAR<i>.</i></span></div></div>
+    <noscript>CLEAR. potrebuje zapnutý JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
